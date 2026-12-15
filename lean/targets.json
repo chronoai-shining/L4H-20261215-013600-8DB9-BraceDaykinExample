@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "3c65c6d57cfbd805f1f39dc2c01ddd448d80109f5d1a85f43ff66c2718c7cbc1",
-      "source": {
-        "revision": "dcfcaf72c9fc9dc57bc64154520fd3766616b41a",
-        "path": "README.md",
-        "sha256": "60c7e7ac5394401dd3d6cb5d2bcfccc4dcb35462fcfbded17be62f941c2ae3db",
-        "authors": [
-          "A. Brace",
-          "David E. Daykin",
-          "Peter Frankl",
-          "Jian Wang"
-        ],
-        "locator": "Section 1, Example 1.2 and its minimum degree, pages 1 and 2",
-        "prior_credit": "Brace and Daykin give the construction and count its members. Frankl and Wang record its minimum degree."
-      },
       "reading": {
         "en": {
           "statement": "For $r\\ge 2$, on an $n$-element ground set with an $(r+1)$-element distinguished set, the Brace–Daykin family is $r$-wise union, has size $(r+2)2^{n-r-1}$ and has minimum degree $2^{n-r-1}$. Every distinguished point attains that degree.",
@@ -38,7 +23,46 @@
           "title": "一般元数的 Brace–Daykin 构造",
           "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Choose an arbitrary subset off the distinguished set and either no point or one point on it. The disjoint alternative choices give the count and the distinguished points give exact attainment.",
+        "correspondence": {
+          "conclusion": "Choose an arbitrary subset off the distinguished set and either no point or one point on it. The disjoint alternative choices give the count and the distinguished points give exact attainment.",
+          "correspondence": "Choose an arbitrary subset off the distinguished set and either no point or one point on it. The disjoint alternative choices give the count and the distinguished points give exact attainment.",
+          "definitions": "The ground set is the labeled finite set of the indicated size. A family consists of distinct subsets. Degrees count family members containing the point. Choices of members allow repetition.",
+          "hypotheses": "Choose an arbitrary subset off the distinguished set and either no point or one point on it. The disjoint alternative choices give the count and the distinguished points give exact attainment.",
+          "reviewer": "site-review-igEiEwQol_cGJYWV6a1aGp3zoRNjiQz20Xas8hXvjoY",
+          "scope": "Section 1, Example 1.2 and its minimum degree, pages 1 and 2",
+          "source_statement": "Choose an arbitrary subset off the distinguished set and either no point or one point on it. The disjoint alternative choices give the count and the distinguished points give exact attainment."
+        },
+        "dependencies": "Mathlib finite sets, products and sums, and real square roots and powers for the Fourier bound.",
+        "domains": "Finite subsets, finite families, natural cardinalities and real scalars where indicated.",
+        "evidence": {
+          "audit_sha256": "548a15a7a2bb81f109894caafd59468026d99f27ba9e6dec6246246b37a8eec6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "08cb6d4801a772ba16ab62cc6a982ceb8d27e516caafd6d758267659bac82f69"
+        },
+        "nonvacuity": "The finite domain includes empty families when coverage or nonemptiness is not required. A singleton family or a family of all singletons supplies a finite test in the relevant positive ground-set cases.",
+        "preparer": "site-publication-dcfcaf72c9fc9dc57bc64154520fd3766616b41a",
+        "reviewer": "site-review-igEiEwQol_cGJYWV6a1aGp3zoRNjiQz20Xas8hXvjoY",
+        "source_sha256": "60c7e7ac5394401dd3d6cb5d2bcfccc4dcb35462fcfbded17be62f941c2ae3db",
+        "target_digest": "3c65c6d57cfbd805f1f39dc2c01ddd448d80109f5d1a85f43ff66c2718c7cbc1"
+      },
+      "source": {
+        "authors": [
+          "A. Brace",
+          "David E. Daykin",
+          "Peter Frankl",
+          "Jian Wang"
+        ],
+        "locator": "Section 1, Example 1.2 and its minimum degree, pages 1 and 2",
+        "path": "README.md",
+        "prior_credit": "Brace and Daykin give the construction and count its members. Frankl and Wang record its minimum degree.",
+        "revision": "dcfcaf72c9fc9dc57bc64154520fd3766616b41a",
+        "sha256": "60c7e7ac5394401dd3d6cb5d2bcfccc4dcb35462fcfbded17be62f941c2ae3db"
+      },
+      "state": "ready",
+      "target_digest": "3c65c6d57cfbd805f1f39dc2c01ddd448d80109f5d1a85f43ff66c2718c7cbc1"
     }
   }
 }
