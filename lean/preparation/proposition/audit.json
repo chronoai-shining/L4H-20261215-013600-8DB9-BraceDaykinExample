@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "When the ambient set equals the distinguished set the family is the empty set and all singletons, with degree exactly one.",
+      "clause": "source-result",
+      "conclusion": "The target combines union avoidance, the exact family size, the degree lower bound and equality at every distinguished point.",
+      "definitions": "The filter retains each subset meeting the distinguished set in zero or one point. Its degree is counted by a membership filter.",
+      "dependencies": "A subset consists of its arbitrary outside part and at most one distinguished point. This gives the product counts.",
+      "hypotheses": "The distinguished cardinality forces the ambient size to be large enough for the powers of two in the statement.",
+      "nonvacuity": "For every ambient size at least the distinguished size such a subset exists and the construction includes each singleton.",
+      "quantifiers": "For every arity at least two the distinguished subset varies over all subsets of size one more than the arity.",
+      "scope_and_credit": "The construction is credited to Brace and Daykin. The minimum degree is recorded directly above Conjecture one dot four.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "08cb6d4801a772ba16ab62cc6a982ceb8d27e516caafd6d758267659bac82f69",
+  "repository": "lean4human/L4H-20261215-013600-8DB9-BraceDaykinExample",
+  "reviewer_operation": "site-review-igEiEwQol_cGJYWV6a1aGp3zoRNjiQz20Xas8hXvjoY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete claim at Section 1, Example 1.2 and its minimum degree, pages 1 and 2 against the frozen source and its definitions. Choosing zero or one distinguished point and freely choosing outside gives the family and degree counts in the precise arity range.",
+  "source_digest": "60c7e7ac5394401dd3d6cb5d2bcfccc4dcb35462fcfbded17be62f941c2ae3db",
+  "target_id": "proposition"
+}
