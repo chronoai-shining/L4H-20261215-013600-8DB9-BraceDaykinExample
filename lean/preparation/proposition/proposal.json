@@ -1,0 +1,78 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Example 1.2 ( [ BD ] ) . Let $|X|\\geq r+1$ and $Z\\subset X$ , $|Z|=r+1$ . Define $\\mathcal{B}_{Z}=\\{B\\subset X:|B\\cap Z|\\leq 1\\}.$ Obviously, $\\mathcal{B}_{Z}$ is $r$ -wise union with $|\\mathcal{B}_{Z}|=(r+2)2^{n-r-1}$ .",
+      "id": "source-result",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ n r : ℕ, 2 ≤ r → ∀ Z : Finset (Fin n), Z.card = r + 1 →\n    let F := braceDaykin Z\n    unionDeficitAtLeast F r 1 ∧ F.card = (r + 2) * 2 ^ (n - r - 1) ∧\n      (∀ x : Fin n, 2 ^ (n - r - 1) ≤ degree F x) ∧\n      (∀ x ∈ Z, degree F x = 2 ^ (n - r - 1))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-dcfcaf72c9fc9dc57bc64154520fd3766616b41a",
+  "reading": {
+    "en": {
+      "contribution": "Choose an arbitrary subset off the distinguished set and either no point or one point on it. The disjoint alternative choices give the count and the distinguished points give exact attainment.",
+      "credit": "Brace and Daykin give the construction and count its members. Frankl and Wang record its minimum degree.",
+      "motivation": "This result isolates a step in the finite union family argument so its hypotheses and conclusion can be checked independently.",
+      "statement": "For $r\\ge 2$, on an $n$-element ground set with an $(r+1)$-element distinguished set, the Brace–Daykin family is $r$-wise union, has size $(r+2)2^{n-r-1}$ and has minimum degree $2^{n-r-1}$. Every distinguished point attains that degree.",
+      "title": "The general Brace–Daykin construction"
+    },
+    "zh": {
+      "contribution": "指定集合之外可任取子集，内部可不取点或只取一个点。指定点给出精确的最小度。",
+      "credit": "A. Brace 与 David E. Daykin 给出集合族构造和成员计数。Peter Frankl 与 Jian Wang 记录其最小度。",
+      "motivation": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。",
+      "statement": "当 $r\\ge 2$ 时，给定 $n$ 元全集和 $r+1$ 元指定子集，构造出的集合族满足 $r$ 重并集条件，大小为 $(r+2)2^{n-r-1}$，最小度为 $2^{n-r-1}$。每个指定点都达到这个度。",
+      "title": "一般元数的 Brace–Daykin 构造"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-013600-8DB9-BraceDaykinExample",
+  "review_scope": {
+    "boundary_cases": "Choose an arbitrary subset off the distinguished set and either no point or one point on it. The disjoint alternative choices give the count and the distinguished points give exact attainment.",
+    "correspondence": {
+      "conclusion": "Choose an arbitrary subset off the distinguished set and either no point or one point on it. The disjoint alternative choices give the count and the distinguished points give exact attainment.",
+      "correspondence": "Choose an arbitrary subset off the distinguished set and either no point or one point on it. The disjoint alternative choices give the count and the distinguished points give exact attainment.",
+      "definitions": "The ground set is the labeled finite set of the indicated size. A family consists of distinct subsets. Degrees count family members containing the point. Choices of members allow repetition.",
+      "hypotheses": "Choose an arbitrary subset off the distinguished set and either no point or one point on it. The disjoint alternative choices give the count and the distinguished points give exact attainment.",
+      "reviewer": "site-review-igEiEwQol_cGJYWV6a1aGp3zoRNjiQz20Xas8hXvjoY",
+      "scope": "Section 1, Example 1.2 and its minimum degree, pages 1 and 2",
+      "source_statement": "Choose an arbitrary subset off the distinguished set and either no point or one point on it. The disjoint alternative choices give the count and the distinguished points give exact attainment."
+    },
+    "dependencies": "Mathlib finite sets, products and sums, and real square roots and powers for the Fourier bound.",
+    "domains": "Finite subsets, finite families, natural cardinalities and real scalars where indicated.",
+    "nonvacuity": "The finite domain includes empty families when coverage or nonemptiness is not required. A singleton family or a family of all singletons supplies a finite test in the relevant positive ground-set cases.",
+    "preparer": "site-publication-dcfcaf72c9fc9dc57bc64154520fd3766616b41a",
+    "reviewer": "site-review-igEiEwQol_cGJYWV6a1aGp3zoRNjiQz20Xas8hXvjoY",
+    "source_sha256": "60c7e7ac5394401dd3d6cb5d2bcfccc4dcb35462fcfbded17be62f941c2ae3db",
+    "target_digest": "3c65c6d57cfbd805f1f39dc2c01ddd448d80109f5d1a85f43ff66c2718c7cbc1"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "A. Brace",
+      "David E. Daykin",
+      "Peter Frankl",
+      "Jian Wang"
+    ],
+    "locator": "Section 1, Example 1.2 and its minimum degree, pages 1 and 2",
+    "path": "README.md",
+    "prior_credit": "Brace and Daykin give the construction and count its members. Frankl and Wang record its minimum degree.",
+    "revision": "dcfcaf72c9fc9dc57bc64154520fd3766616b41a",
+    "sha256": "60c7e7ac5394401dd3d6cb5d2bcfccc4dcb35462fcfbded17be62f941c2ae3db"
+  },
+  "source_digest": "60c7e7ac5394401dd3d6cb5d2bcfccc4dcb35462fcfbded17be62f941c2ae3db",
+  "sources": {
+    "README.md": {
+      "sha256": "60c7e7ac5394401dd3d6cb5d2bcfccc4dcb35462fcfbded17be62f941c2ae3db"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Fintype.Powerset\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Analysis.Real.Sqrt\n\nopen scoped BigOperators\n\nabbrev Family (n : ℕ) := Finset (Finset (Fin n))\n\ndef degree {n : ℕ} (F : Family n) (x : Fin n) : ℕ :=\n  (F.filter fun A => x ∈ A).card\n\ndef unionDeficitAtLeast {n : ℕ} (F : Family n) (r d : ℕ) : Prop :=\n  ∀ A : Fin r → Finset (Fin n), (∀ i, A i ∈ F) →\n    ((Finset.univ.biUnion A).card : ℕ) + d ≤ n\n\ndef braceDaykin {n : ℕ} (Z : Finset (Fin n)) : Family n :=\n  (Finset.univ.powerset.filter fun A => (A ∩ Z).card ≤ 1)\n\ndef wishpool_target_prop : Prop :=\n  ∀ n r : ℕ, 2 ≤ r → ∀ Z : Finset (Fin n), Z.card = r + 1 →\n    let F := braceDaykin Z\n    unionDeficitAtLeast F r 1 ∧ F.card = (r + 2) * 2 ^ (n - r - 1) ∧\n      (∀ x : Fin n, 2 ^ (n - r - 1) ≤ degree F x) ∧\n      (∀ x ∈ Z, degree F x = 2 ^ (n - r - 1))\n",
+    "state": "preparing",
+    "target_digest": "3c65c6d57cfbd805f1f39dc2c01ddd448d80109f5d1a85f43ff66c2718c7cbc1"
+  },
+  "target_id": "proposition"
+}
